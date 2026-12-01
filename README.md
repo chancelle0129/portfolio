@@ -1,6 +1,11 @@
 # Portfolio Professionnel - Développeur Web & Mobile
 
-Un portfolio moderne et professionnel créé avec React, Vite et Tailwind CSS. Le site présente les services, formations, projets et compétences d'un développeur web et mobile basé en Afrique.
+Un portfolio moderne créé avec React, TypeScript, Vite, Tailwind CSS et Express. Il présente les services, formations, projets, compétences et coordonnées d'un développeur web et mobile.
+
+## 🚀 Démonstration
+
+- **Démo en ligne :** [À compléter après le déploiement Vercel](https://VOTRE-DEMO.vercel.app)
+- **Code source :** [GitHub - chancelle0129/portfolio](https://github.com/chancelle0129/portfolio)
 
 ## 🎯 Fonctionnalités
 
@@ -31,29 +36,30 @@ Un portfolio moderne et professionnel créé avec React, Vite et Tailwind CSS. L
 - **Services**: Web, Mobile, Refonte, Maintenance
 - **Formations**: Web, Mobile, Initiation, Programmation
 
-## 🚀 Démarrage Rapide
+## 🚀 Démarrage rapide
+
+### Prérequis
+
+- Node.js 18 ou supérieur
+- npm
 
 ### Installation
 
 ```bash
-# Installer les dépendances
-pnpm install
-
-# Démarrer le serveur de développement
-pnpm dev
-
-# Accéder à http://localhost:8080
+npm install
+npm run dev
 ```
 
-### Build pour la Production
+L'application est accessible localement sur `http://localhost:8080`.
+
+### Build de production
 
 ```bash
-# Créer une build de production
-pnpm build
-
-# Tester localement la build
-pnpm start
+npm run build
+npm start
 ```
+
+Le frontend est généré dans `dist/spa` et le serveur dans `dist/server`.
 
 ## 📚 Structure du Projet
 
